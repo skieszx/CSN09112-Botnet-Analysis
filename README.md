@@ -36,7 +36,7 @@ The following technologies are intended to be used:
 ## Project Progress
 
 - [x] Initialise GitHub repository
-- [ ] Configure and document testbed infrastructure
+- [x] Configure and document testbed infrastructure
 - [ ] Conduct dynamic analysis
 - [ ] Analyse network communications
 - [ ] Conduct static analysis
