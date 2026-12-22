@@ -50,6 +50,8 @@ the virtualised testbed.
 - [x] Document initial firewall configuration
 - [x] Capture and analyse baseline network traffic
 - [x] Verify external network isolation using ICMP and DNS tests
+- [x] Establish experimental methodology
+- [ ] Capture and analyse isolated baseline traffic
 - [ ] Conduct dynamic analysis
 - [ ] Analyse bot and controller network communications
 - [ ] Conduct static analysis
@@ -72,6 +74,7 @@ following directories.
 | [03 – Network Baseline](03-Network-Baseline/) | Bidirectional connectivity testing and initial pfSense firewall rule analysis |
 | [04 – Baseline Traffic](04-Baseline-Traffic/) | Comparative analysis of background network activity across Ubuntu and Windows |
 | [05 – Network Isolation](05-Network-Isolation/) | External network isolation and verification of internal connectivity |
+| [06 – Experimental Methodology](06-Experimental-Methodology/) | Experimental design, repeatability, evidence collection and evaluation criteria |
 
 ## Disclaimer
 
