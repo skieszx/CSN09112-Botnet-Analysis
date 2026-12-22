@@ -26,16 +26,25 @@ and botnet-related behaviour.
 
 ## 3. Repeatability
 
-Three observations are planned for each comparable
-experimental condition to identify consistent behaviour
-and reduce the influence of anomalous results.
+The connected and isolated baseline captures serve as
+preliminary reference observations for identifying
+existing background network activity.
 
-Network addressing, observation periods and monitoring
-interfaces will remain consistent wherever possible.
-Variations between experiments will be documented.
+Three observations are planned for each principal
+dynamic analysis and IDS evaluation condition to
+assess the consistency of findings and reduce the
+influence of anomalous results.
 
-An additional baseline will be collected under isolated
-network conditions to support subsequent comparisons.
+Network addressing, monitoring interfaces and
+observation periods will remain consistent wherever
+possible.
+
+Any variations between experimental conditions will
+be documented and considered during evaluation.
+
+An additional baseline was collected under isolated
+network conditions, as documented in Section 07,
+to support subsequent experimental comparisons.
 
 ## 4. Evidence Collection
 
