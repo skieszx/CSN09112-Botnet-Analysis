@@ -46,7 +46,10 @@ the virtualised testbed.
 - [x] Configure and document testbed infrastructure
 - [x] Install and verify analysis tools
 - [x] Validate initial Snort configuration on Ubuntu
-- [ ] Verify network isolation and connectivity
+- [x] Verify bidirectional ICMP connectivity
+- [x] Document initial firewall configuration
+- [ ] Verify external network isolation
+- [ ] Capture baseline network traffic
 - [ ] Conduct dynamic analysis
 - [ ] Analyse network communications
 - [ ] Conduct static analysis
