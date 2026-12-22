@@ -51,7 +51,7 @@ the virtualised testbed.
 - [x] Capture and analyse baseline network traffic
 - [x] Verify external network isolation using ICMP and DNS tests
 - [x] Establish experimental methodology
-- [ ] Capture and analyse isolated baseline traffic
+- [x] Capture and analyse isolated baseline traffic
 - [ ] Conduct dynamic analysis
 - [ ] Analyse bot and controller network communications
 - [ ] Conduct static analysis
@@ -75,6 +75,7 @@ following directories.
 | [04 – Baseline Traffic](04-Baseline-Traffic/) | Comparative analysis of background network activity across Ubuntu and Windows |
 | [05 – Network Isolation](05-Network-Isolation/) | External network isolation and verification of internal connectivity |
 | [06 – Experimental Methodology](06-Experimental-Methodology/) | Experimental design, repeatability, evidence collection and evaluation criteria |
+| [07 – Isolated Baseline](07-Isolated-Baseline/) | Comparative analysis of background network activity following external network isolation |
 
 ## Disclaimer
 
