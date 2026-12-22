@@ -48,14 +48,14 @@ the virtualised testbed.
 - [x] Validate initial Snort configuration on Ubuntu
 - [x] Verify bidirectional ICMP connectivity
 - [x] Document initial firewall configuration
-- [ ] Verify external network isolation
-- [x] Capture baseline network traffic
+- [x] Capture and analyse baseline network traffic
+- [x] Verify external network isolation using ICMP and DNS tests
 - [ ] Conduct dynamic analysis
-- [ ] Analyse network communications
+- [ ] Analyse bot and controller network communications
 - [ ] Conduct static analysis
 - [ ] Develop Snort detection rules
 - [ ] Test and refine detection rules
-- [ ] Evaluate firewall restrictions
+- [ ] Implement and evaluate firewall restrictions
 - [ ] Complete literature review
 - [ ] Finalise coursework report
 
@@ -71,6 +71,7 @@ following directories.
 | [02 – Analysis Tools](02-Analysis-Tools/) | Software inventory, Snort installation and configuration validation |
 | [03 – Network Baseline](03-Network-Baseline/) | Bidirectional connectivity testing and initial pfSense firewall rule analysis |
 | [04 – Baseline Traffic](04-Baseline-Traffic/) | Comparative analysis of background network activity across Ubuntu and Windows |
+| [05 – Network Isolation](05-Network-Isolation/) | External network isolation and verification of internal connectivity |
 
 ## Disclaimer
 
