@@ -49,7 +49,7 @@ the virtualised testbed.
 - [x] Verify bidirectional ICMP connectivity
 - [x] Document initial firewall configuration
 - [ ] Verify external network isolation
-- [ ] Capture baseline network traffic
+- [x] Capture baseline network traffic
 - [ ] Conduct dynamic analysis
 - [ ] Analyse network communications
 - [ ] Conduct static analysis
@@ -69,6 +69,8 @@ following directories.
 |---------|-------------|
 | [01 – Infrastructure](01-Infrastructure/) | Network topology, host configuration and connectivity verification |
 | [02 – Analysis Tools](02-Analysis-Tools/) | Software inventory, Snort installation and configuration validation |
+| [03 – Network Baseline](03-Network-Baseline/) | Bidirectional connectivity testing and initial pfSense firewall rule analysis |
+| [04 – Baseline Traffic](04-Baseline-Traffic/) | Comparative analysis of background network activity across Ubuntu and Windows |
 
 ## Disclaimer
 
