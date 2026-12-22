@@ -25,18 +25,28 @@ Snort-based intrusion detection system.
 
 ## Experimental Environment
 
-The following technologies are intended to be used:
+The following technologies were used to establish
+the virtualised testbed.
 
-- Apporto
-- Windows Server
-- Linux
-- Wireshark
-- Snort
+| Technology | Version / Environment |
+|------------|-----------------------|
+| Virtualisation Platform | Apporto / GNS3 |
+| Linux | Ubuntu 22.04.5 LTS |
+| Windows | Windows 7 SP1 (64-bit) |
+| Firewall | pfSense 2.7.2 |
+| Snort (Ubuntu) | 2.9.15.1 |
+| Snort (Windows) | 2.9.18.1 |
+| Wireshark (Ubuntu) | 3.6.2 |
+| Wireshark (Windows) | 3.4.9 |
+| tcpdump | 4.99.1 |
 
 ## Project Progress
 
 - [x] Initialise GitHub repository
 - [x] Configure and document testbed infrastructure
+- [x] Install and verify analysis tools
+- [x] Validate initial Snort configuration on Ubuntu
+- [ ] Verify network isolation and connectivity
 - [ ] Conduct dynamic analysis
 - [ ] Analyse network communications
 - [ ] Conduct static analysis
@@ -48,9 +58,14 @@ The following technologies are intended to be used:
 
 ## Documentation
 
-Experimental procedures, screenshots, observations,
-detection rules and evaluation results will be documented
-throughout the investigation.
+Experimental procedures, screenshots, observations
+and evaluation results are organised into the
+following directories.
+
+| Section | Description |
+|---------|-------------|
+| [01 – Infrastructure](01-Infrastructure/) | Network topology, host configuration and connectivity verification |
+| [02 – Analysis Tools](02-Analysis-Tools/) | Software inventory, Snort installation and configuration validation |
 
 ## Disclaimer
 
