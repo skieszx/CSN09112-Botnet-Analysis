@@ -18,10 +18,6 @@ prior to isolation.
 | Ubuntu | 192.168.10.7 | 192.168.10.254 |
 | Windows 7 | 192.168.11.7 | 192.168.11.254 |
 
-![Ubuntu Routing Table](23-ubuntu-routing-table.png)
-
-![Windows Routing Table](24-windows-routing-table.png)
-
 ## Network Isolation
 
 External connectivity was restricted by suspending the
@@ -31,8 +27,6 @@ GNS3.
 This preserved the existing network architecture and
 pfSense configuration while disconnecting the identified
 external network path.
-
-![Suspended NAT Connection](25-gns3-nat-suspended.png)
 
 ## External Connectivity Testing
 
@@ -48,10 +42,6 @@ to assess external hostname resolution.
 | Windows to 8.8.8.8 | 100% packet loss |
 | Ubuntu DNS resolution | Timeout after 5 seconds |
 
-![Ubuntu External Connectivity](26-ubuntu-external-connectivity.png)
-
-![Windows External Connectivity](27-windows-external-connectivity.png)
-
 ## Internal Connectivity Testing
 
 Bidirectional ICMP connectivity was tested between the
@@ -62,10 +52,6 @@ suspension of the NAT connection.
 |--------|-------------|-------------|-------------|
 | Ubuntu | Windows | 0% | 1.528 ms |
 | Windows | Ubuntu | 0% | 1 ms |
-
-![Ubuntu Internal Connectivity](28-ubuntu-internal-connectivity.png)
-
-![Windows Internal Connectivity](29-windows-internal-connectivity.png)
 
 ## Findings
 
@@ -81,3 +67,12 @@ These findings provide evidence of external network
 isolation for the tested traffic. Further verification
 would be required to establish comprehensive isolation
 across all protocols and potential network paths.
+
+## 8. Supporting Evidence
+- [Ubuntu Routing Table](23-ubuntu-routing-table.png)
+- [Windows Routing Table](24-windows-routing-table.png)
+- [Suspended NAT Connection](25-gns3-nat-suspended.png)
+- [Ubuntu External Connectivity](26-ubuntu-external-connectivity.png)
+- [Windows External Connectivity](27-windows-external-connectivity.png)
+- [Ubuntu Internal Connectivity](28-ubuntu-internal-connectivity.png)
+- [Windows Internal Connectivity](29-windows-internal-connectivity.png)
