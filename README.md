@@ -53,6 +53,11 @@ the virtualised testbed.
 - [x] Establish experimental methodology
 - [x] Capture and analyse isolated baseline traffic
 - [x] Establish Windows and Ubuntu host activity baselines
+- [x] Establish replacement virtualised analysis environment
+- [x] Install and verify Windows-based analysis tools
+- [x] Validate standalone Snort configuration
+- [ ] Verify replacement environment isolation
+- [ ] Establish replacement host and network baseline
 - [ ] Conduct dynamic analysis
 - [ ] Analyse bot and controller network communications
 - [ ] Conduct static analysis
@@ -78,6 +83,7 @@ following directories.
 | [06 – Experimental Methodology](06-Experimental-Methodology/) | Experimental design, repeatability, evidence collection and evaluation criteria |
 | [07 – Isolated Baseline](07-Isolated-Baseline/) | Comparative analysis of background network activity following external network isolation |
 | [08 – Host Activity Baseline](08-Host-Activity-Baseline/) | Analysis of existing processes, network sockets, running services and resource utilisation |
+| 09 – Replacement Environment | Standalone Windows Server deployment, analysis tool installation and Snort configuration validation |
 
 ## Disclaimer
 
