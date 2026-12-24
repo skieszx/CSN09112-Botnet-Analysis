@@ -93,7 +93,13 @@ the virtualised testbed.
 - [x] Retest refined rules against experimental and benign traffic
 - [x] Conduct comparative detection evaluation
 - [x] Evaluate detection limitations and sensitivity trade-offs
-- [ ] Implement and evaluate firewall restrictions
+- [x] Examine existing Windows Defender Firewall configuration
+- [x] Design and implement outbound firewall restrictions
+- [x] Verify effective firewall policy
+- [x] Conduct controlled firewall connectivity testing
+- [x] Evaluate loopback enforcement limitations
+- [x] Compare detection and prevention mechanisms
+- [x] Identify potential mitigation improvements
 - [ ] Complete literature review
 - [ ] Finalise coursework report
 
@@ -121,6 +127,7 @@ following directories.
 | [14 – Behavioural Verification](14-Behavioural-Verification/) | Application-layer message analysis, hexadecimal representation, connection behaviour, response timing and verification of dynamic findings |
 | [15 – Snort Detection Rules](15-Snort-Detection-Rules/) | Development, implementation and validation of five custom Snort detection signatures using independently captured experimental traffic |
 | [16 – Detection Evaluation](16-Detection-Evaluation/) | Controlled false-positive testing, frequency-based rule refinement, comparative alert analysis and evaluation of detection limitations |
+| [17 – Firewall Implementation and Evaluation](17-Firewall-Implementation-and-Evaluation/) | Outbound firewall restriction implementation, effective policy verification, controlled connectivity testing and evaluation of loopback enforcement limitations |
 
 ## Disclaimer
 
