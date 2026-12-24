@@ -83,6 +83,24 @@ point for subsequent analysis. However, this observation alone
 does not confirm that the capture interface was functioning
 correctly.
 
+### 6.2 Loopback Capture Verification
+
+Following the isolated baseline capture, a positive control test
+was conducted to verify the functionality of the Npcap loopback
+interface.
+
+The following command was executed while Wireshark was capturing
+traffic:
+
+    ping -n 4 127.0.0.1
+
+| Metric | Result |
+|---|---|
+| ICMP Echo Requests | 4 |
+| ICMP Echo Replies | 4 |
+| Total Packets Captured | 8 |
+| Packet Loss | 0% |
+
 ## 7. Observations and Limitations
 
 The disconnected network adapter, unsuccessful ICMP transmissions and failed DNS queries provide evidence that external network connectivity was unavailable during testing.
@@ -97,3 +115,4 @@ These tests assess external network connectivity at the time of testing. They do
 - [External ICMP Connectivity Test](55-windows-server-external-icmp.png)
 - [External DNS Resolution Test](56-windows-server-external-dns.png)
 - [Isolated Network Traffic Baseline](57-windows-server-isolated-baseline.png)
+- [Loopback Capture Verification](58-windows-server-loopback-verification.png)
