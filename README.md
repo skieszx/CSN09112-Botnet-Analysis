@@ -25,8 +25,9 @@ Snort-based intrusion detection system.
 
 ## Experimental Environment
 
-The following technologies were used to establish
-the virtualised testbed.
+Two virtualised environments were used during the investigation.
+
+### Original Environment
 
 | Technology | Version / Environment |
 |------------|-----------------------|
@@ -40,7 +41,21 @@ the virtualised testbed.
 | Wireshark (Windows) | 3.4.9 |
 | tcpdump | 4.99.1 |
 
-## Project Progress
+### Replacement Environment
+
+| Technology | Version / Environment |
+|------------|-----------------------|
+| Virtualisation Platform | Oracle VirtualBox |
+| Operating System | Windows Server 2022 Standard Evaluation |
+| Snort | 2.9.20 |
+| Wireshark | 5.0.1 |
+| Npcap | 1.89 |
+| Firewall | Windows Defender Firewall |
+| Network Configuration | Standalone isolated environment |
+
+Following the loss of access to the original Apporto infrastructure on 23 December 2026, a replacement virtualised environment was established to continue the investigation.
+
+Sections 01–08 document the original environment. Sections 09–17 document the replacement environment and subsequent experimental investigation.
 
 ## Coursework Progress
 
@@ -131,6 +146,6 @@ following directories.
 
 ## Disclaimer
 
-All experimental activities are undertaken within an
-authorised university laboratory environment for academic
-and defensive cybersecurity research purposes.
+All experimental activities were undertaken for authorised academic and defensive cybersecurity research purposes within controlled virtualised environments.
+
+The repository contains experimental documentation, packet captures, detection signatures and supporting evidence. The supplied coursework executables have been excluded from the repository.
