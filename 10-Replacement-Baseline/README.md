@@ -85,7 +85,7 @@ The virtual machine was left idle during the capture period to minimise user-gen
 
 | Metric | Result |
 |---|---|
-| Capture Duration | Approximately 300 seconds |
+| Capture Duration | 300 seconds |
 | Total Packets | 27 |
 | Total Bytes | 2,227 |
 | Ethernet Packets | 27 |
