@@ -56,15 +56,15 @@ the virtualised testbed.
 - [x] Establish replacement virtualised analysis environment
 - [x] Install and verify Windows-based analysis tools
 - [x] Validate standalone Snort configuration
+- [x] Establish replacement host and network baseline
+- [x] Complete literature review
 - [ ] Verify replacement environment isolation
-- [ ] Establish replacement host and network baseline
 - [ ] Conduct dynamic analysis
 - [ ] Analyse bot and controller network communications
 - [ ] Conduct static analysis
 - [ ] Develop Snort detection rules
 - [ ] Test and refine detection rules
 - [ ] Implement and evaluate firewall restrictions
-- [ ] Complete literature review
 - [ ] Finalise coursework report
 
 ## Documentation
@@ -84,6 +84,7 @@ following directories.
 | [07 – Isolated Baseline](07-Isolated-Baseline/) | Comparative analysis of background network activity following external network isolation |
 | [08 – Host Activity Baseline](08-Host-Activity-Baseline/) | Analysis of existing processes, network sockets, running services and resource utilisation |
 | 09 – Replacement Environment | Standalone Windows Server deployment, analysis tool installation and Snort configuration validation |
+| 10 – Replacement Baseline | Windows Server process, service, network endpoint and baseline traffic analysis |
 
 ## Disclaimer
 
