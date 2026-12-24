@@ -327,11 +327,11 @@ The investigation demonstrated the complementary benefits of static and dynamic 
 ## Supporting Evidence
 
 - [70 - File Identification and SHA-256 Hashes](70-file-identification-hashes.png)
-- [71 - Executable Metadata](71-executable-metadata.webp)
-- [72 - Digital Signature Verification](72-digital-signature-verification.webp)
-- [73 - Executable Format and Assembly Identification](73-executable-format.webp)
-- [74 - Embedded String Verification](74-embedded-string-verification.webp)
-- [75 - Static Analysis Positive Control](75-static-analysis-validation.webp)
+- [71 - Executable Metadata](71-executable-metadata.png)
+- [72 - Digital Signature Verification](72-digital-signature-verification.png)
+- [73 - Executable Format and Assembly Identification](73-executable-format.png)
+- [74 - Embedded String Verification](74-embedded-string-verification.png)
+- [75 - Static Analysis Positive Control](75-static-analysis-validation.png)
 
 ## Related Investigations
 
