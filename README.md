@@ -64,9 +64,15 @@ the virtualised testbed.
 - [x] Analyse TCP connections and communication patterns
 - [x] Identify application-layer requests and responses
 - [x] Identify preliminary detection indicators
-- [ ] Conduct static analysis
+- [x] Conduct static analysis
+- [x] Calculate executable SHA-256 hashes
+- [x] Examine executable metadata and digital signatures
+- [x] Identify executable format and assembly characteristics
+- [x] Conduct targeted embedded string analysis
+- [x] Validate string analysis using a positive control experiment
+- [x] Compare initial static and dynamic analysis findings
 - [ ] Investigate encoded application data
-- [ ] Verify dynamic analysis findings
+- [ ] Complete behavioural verification
 - [ ] Develop Snort detection rules
 - [ ] Test and refine detection rules
 - [ ] Evaluate false positives and detection limitations
@@ -94,6 +100,7 @@ following directories.
 | [10 – Replacement Baseline](10-Replacement-Baseline/) | Windows Server process, service, network endpoint and baseline traffic analysis |
 | [11 – Replacement Isolation and Baseline](11-Replacement-Environment-Isolation/) | Verification of external network isolation, isolated loopback traffic baseline and Snort alert validation |
 | [12 – Dynamic Analysis](12-Dynamic-Analysis/) | Independent packet capture, TCP conversation analysis, application-layer communications, process correlation and identification of potential detection indicators |
+| [13 – Static Analysis](13-Static-Analysis/) | SHA-256 hashing, executable metadata, digital signature verification, .NET assembly identification and embedded string analysis |
 
 ## Disclaimer
 
