@@ -79,9 +79,20 @@ the virtualised testbed.
 - [x] Analyse application response timings
 - [x] Corroborate initial dynamic analysis findings
 - [ ] Establish underlying message transformation mechanism
-- [ ] Develop Snort detection rules
-- [ ] Test and refine detection rules
-- [ ] Evaluate false positives and detection limitations
+- [x] Develop custom Snort detection rules
+- [x] Implement port-based detection
+- [x] Implement content-based detection
+- [x] Implement regular expression detection
+- [x] Validate custom Snort configuration
+- [x] Test detection rules against experimental traffic
+- [x] Evaluate detection rules against baseline traffic
+- [x] Conduct controlled false-positive testing
+- [x] Identify limitations of initial detection rules
+- [x] Implement frequency-based detection refinement
+- [x] Validate refined detection configuration
+- [x] Retest refined rules against experimental and benign traffic
+- [x] Conduct comparative detection evaluation
+- [x] Evaluate detection limitations and sensitivity trade-offs
 - [ ] Implement and evaluate firewall restrictions
 - [ ] Complete literature review
 - [ ] Finalise coursework report
@@ -108,6 +119,8 @@ following directories.
 | [12 – Dynamic Analysis](12-Dynamic-Analysis/) | Independent packet capture, TCP conversation analysis, application-layer communications, process correlation and identification of potential detection indicators |
 | [13 – Static Analysis](13-Static-Analysis/) | SHA-256 hashing, executable metadata, digital signature verification, .NET assembly identification and embedded string analysis |
 | [14 – Behavioural Verification](14-Behavioural-Verification/) | Application-layer message analysis, hexadecimal representation, connection behaviour, response timing and verification of dynamic findings |
+| [15 – Snort Detection Rules](15-Snort-Detection-Rules/) | Development, implementation and validation of five custom Snort detection signatures using independently captured experimental traffic |
+| [16 – Detection Evaluation](16-Detection-Evaluation/) | Controlled false-positive testing, frequency-based rule refinement, comparative alert analysis and evaluation of detection limitations |
 
 ## Disclaimer
 
