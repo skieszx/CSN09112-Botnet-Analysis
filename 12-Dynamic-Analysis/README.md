@@ -428,11 +428,11 @@ These findings provide an evidence-based foundation for subsequent static analys
 
 - [60 - Isolated Listening Ports](60-isolated-listening-ports.png)
 - [61 - Isolated Port and Process Mapping](61-isolated-port-process-mapping.png)
-- [62 - Loopback Application Execution](62-loopback-execution.webp)
+- [62 - Loopback Application Execution](62-loopback-execution.png)
 
 ### Network Analysis Evidence
 
-- [63 - Wireshark Packet Capture](63-wireshark-capture.webp)
+- [63 - Wireshark Packet Capture](63-wireshark-capture.png)
 - [64 - Protocol Hierarchy](64-protocol-hierarchy.png)
 - [65 - TCP Conversations](65-tcp-conversations.png)
 - [66 - IPv4 Endpoints](66-ipv4-endpoints.png)
