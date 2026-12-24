@@ -109,6 +109,35 @@ This represents a change from the connected baseline documented in Section 10, w
 
 These tests assess external network connectivity at the time of testing. They do not independently establish complete virtual machine containment or verify the status of host integration features.
 
+## Snort Detection Validation
+
+Following the successful capture of loopback traffic, an offline
+Snort detection test was conducted using the independently
+generated PCAP file.
+
+A custom ICMP detection rule was implemented within local.rules.
+
+    alert icmp any any -> any any (msg:"ICMP Test"; sid:1000001; rev:1;)
+
+Initial testing identified eight ICMP packets but generated zero
+alerts. Checksum validation was subsequently disabled for offline
+analysis using the -k none parameter.
+
+The repeated test successfully generated eight alerts,
+corresponding to four ICMP echo requests and four echo replies.
+
+| Metric | Result |
+|---|---|
+| Packets analysed | 8 |
+| Alerts generated | 8 |
+| Detection rate | 100% |
+
+This confirmed that Snort could successfully process locally
+captured traffic and generate alerts using custom detection rules.
+
+Further testing is required to evaluate botnet-specific detection
+capabilities and false positive rates.
+
 ## 8. Supporting Evidence
 
 - [Windows Server Network Isolation](54-windows-server-network-isolation.png)
@@ -116,3 +145,4 @@ These tests assess external network connectivity at the time of testing. They do
 - [External DNS Resolution Test](56-windows-server-external-dns.png)
 - [Isolated Network Traffic Baseline](57-windows-server-isolated-baseline.png)
 - [Loopback Capture Verification](58-windows-server-loopback-verification.png)
+- [Snort ICMP Detection Validation](59-snort-icmp-validation.png)
