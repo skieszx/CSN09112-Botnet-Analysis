@@ -307,11 +307,11 @@ The findings provide a documented basis for subsequent development and evaluatio
 
 ## Supporting Evidence
 
-- [76 - Application Payload Isolation](76-application-payload-isolation.webp)
-- [77 - Hexadecimal Stream Analysis](77-hexadecimal-stream-analysis.webp)
+- [76 - Application Payload Isolation](76-application-payload-isolation.png)
+- [77 - Hexadecimal Stream Analysis](77-hexadecimal-stream-analysis.png)
 - [78 - Response Payload Analysis](78-response-payload-analysis.png)
-- [79 - Connection Attempt Verification](79-connection-attempt-verification.webp)
-- [80 - TCP Reset Verification](80-tcp-reset-verification.webp)
+- [79 - Connection Attempt Verification](79-connection-attempt-verification.png)
+- [80 - TCP Reset Verification](80-tcp-reset-verification.png)
 
 ## Related Investigations
 
