@@ -16,7 +16,7 @@ This baseline provides a reference point for identifying subsequent changes in r
 | Network Configuration | VirtualBox NAT |
 | Packet Capture Tool | Wireshark 5.0.1 |
 | Capture Interfaces | Ethernet and Npcap Loopback |
-| Capture Duration | Approximately 5 minutes |
+| Capture Duration | 5 minutes |
 
 ## 3. Host Activity Baseline
 
