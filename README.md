@@ -56,15 +56,22 @@ the virtualised testbed.
 - [x] Establish replacement virtualised analysis environment
 - [x] Install and verify Windows-based analysis tools
 - [x] Validate standalone Snort configuration
-- [x] Establish replacement host and network baseline
-- [x] Complete literature review
 - [x] Verify replacement environment isolation
-- [ ] Conduct dynamic analysis
-- [ ] Analyse bot and controller network communications
+- [x] Establish replacement host and network baseline
+- [x] Validate offline Snort alert generation
+- [x] Conduct initial dynamic analysis
+- [x] Independently capture bot and controller communications
+- [x] Analyse TCP connections and communication patterns
+- [x] Identify application-layer requests and responses
+- [x] Identify preliminary detection indicators
 - [ ] Conduct static analysis
+- [ ] Investigate encoded application data
+- [ ] Verify dynamic analysis findings
 - [ ] Develop Snort detection rules
 - [ ] Test and refine detection rules
+- [ ] Evaluate false positives and detection limitations
 - [ ] Implement and evaluate firewall restrictions
+- [ ] Complete literature review
 - [ ] Finalise coursework report
 
 ## Documentation
@@ -83,9 +90,10 @@ following directories.
 | [06 – Experimental Methodology](06-Experimental-Methodology/) | Experimental design, repeatability, evidence collection and evaluation criteria |
 | [07 – Isolated Baseline](07-Isolated-Baseline/) | Comparative analysis of background network activity following external network isolation |
 | [08 – Host Activity Baseline](08-Host-Activity-Baseline/) | Analysis of existing processes, network sockets, running services and resource utilisation |
-| 09 – Replacement Environment | Standalone Windows Server deployment, analysis tool installation and Snort configuration validation |
-| 10 – Replacement Baseline | Windows Server process, service, network endpoint and baseline traffic analysis |
-| 11 – Replacement Isolation and Baseline | Verification of external network isolation and collection of an isolated loopback traffic baseline |
+| [09 – Replacement Environment](09-Replacement-Environment/) | Standalone Windows Server deployment, analysis tool installation and Snort configuration validation |
+| [10 – Replacement Baseline](10-Replacement-Baseline/) | Windows Server process, service, network endpoint and baseline traffic analysis |
+| [11 – Replacement Isolation and Baseline](11-Replacement-Environment-Isolation/) | Verification of external network isolation, isolated loopback traffic baseline and Snort alert validation |
+| [12 – Dynamic Analysis](12-Dynamic-Analysis/) | Independent packet capture, TCP conversation analysis, application-layer communications, process correlation and identification of potential detection indicators |
 
 ## Disclaimer
 
