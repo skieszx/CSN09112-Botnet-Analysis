@@ -93,9 +93,11 @@ The initial NAT configuration was used during software installation. Network iso
 
 ## 8. Supporting Evidence
 
-- [Virtual Machine Configuration](windows-server-vm-configuration.png)
-- [Clean Virtual Machine Snapshot](windows-server-clean-snapshot.png)
-- [Wireshark Version](windows-server-wireshark-version.png)
-- [Snort Version](windows-server-snort-version.png)
-- [Snort Network Interfaces](windows-server-snort-interfaces.png)
-- [Snort Configuration Validation](windows-server-snort-validation.png)
+## 8. Supporting Evidence
+
+- [Virtual Machine Configuration](42-windows-server-vm-configuration.png)
+- [Clean Virtual Machine Snapshot](43-windows-server-clean-snapshot.png)
+- [Wireshark Version](44-windows-server-wireshark-version.png)
+- [Snort Version](45-windows-server-snort-version.png)
+- [Snort Network Interfaces](46-windows-server-snort-interfaces.png)
+- [Snort Configuration Validation](47-windows-server-snort-validation.png)
