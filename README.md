@@ -85,7 +85,7 @@ following directories.
 | [08 – Host Activity Baseline](08-Host-Activity-Baseline/) | Analysis of existing processes, network sockets, running services and resource utilisation |
 | 09 – Replacement Environment | Standalone Windows Server deployment, analysis tool installation and Snort configuration validation |
 | 10 – Replacement Baseline | Windows Server process, service, network endpoint and baseline traffic analysis |
-| 11 – Replacement Environment Isolation | Verification of network disconnection and external connectivity restrictions |
+| 11 – Replacement Isolation and Baseline | Verification of external network isolation and collection of an isolated loopback traffic baseline |
 
 ## Disclaimer
 
