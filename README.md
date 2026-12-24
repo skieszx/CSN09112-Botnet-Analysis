@@ -42,6 +42,8 @@ the virtualised testbed.
 
 ## Project Progress
 
+## Coursework Progress
+
 - [x] Initialise GitHub repository
 - [x] Configure and document testbed infrastructure
 - [x] Install and verify analysis tools
@@ -71,8 +73,12 @@ the virtualised testbed.
 - [x] Conduct targeted embedded string analysis
 - [x] Validate string analysis using a positive control experiment
 - [x] Compare initial static and dynamic analysis findings
-- [ ] Investigate encoded application data
-- [ ] Complete behavioural verification
+- [x] Investigate application-layer message representation
+- [x] Verify application payload structure and message termination
+- [x] Verify TCP connection attempts and reset behaviour
+- [x] Analyse application response timings
+- [x] Corroborate initial dynamic analysis findings
+- [ ] Establish underlying message transformation mechanism
 - [ ] Develop Snort detection rules
 - [ ] Test and refine detection rules
 - [ ] Evaluate false positives and detection limitations
@@ -101,6 +107,7 @@ following directories.
 | [11 – Replacement Isolation and Baseline](11-Replacement-Environment-Isolation/) | Verification of external network isolation, isolated loopback traffic baseline and Snort alert validation |
 | [12 – Dynamic Analysis](12-Dynamic-Analysis/) | Independent packet capture, TCP conversation analysis, application-layer communications, process correlation and identification of potential detection indicators |
 | [13 – Static Analysis](13-Static-Analysis/) | SHA-256 hashing, executable metadata, digital signature verification, .NET assembly identification and embedded string analysis |
+| [14 – Behavioural Verification](14-Behavioural-Verification/) | Application-layer message analysis, hexadecimal representation, connection behaviour, response timing and verification of dynamic findings |
 
 ## Disclaimer
 
