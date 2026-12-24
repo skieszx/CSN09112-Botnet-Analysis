@@ -1,4 +1,4 @@
-# 11 – Replacement Environment Isolation
+# 11 – Replacement-Isolation-and-Baseline
 
 ## 1. Objective
 
@@ -63,6 +63,26 @@ The displayed DNS server address was 127.0.0.1, and neither query received a res
 | External ICMP | Unsuccessful | 100% packet loss | Pass |
 | DNS Resolution | Unsuccessful | No response | Pass |
 
+### 6.1 Isolated Network Traffic Baseline
+
+Following network isolation, a five-minute Wireshark capture was
+conducted using the Npcap loopback interface.
+
+| Metric | Result |
+|---|---|
+| Capture Interface | Npcap Loopback |
+| Capture Duration | 5 minutes |
+| Packets Captured | 0 |
+
+No packets were observed during the capture period. Wireshark
+automatically closed the temporary capture file because no data
+was recorded.
+
+The absence of captured traffic provides a preliminary reference
+point for subsequent analysis. However, this observation alone
+does not confirm that the capture interface was functioning
+correctly.
+
 ## 7. Observations and Limitations
 
 The disconnected network adapter, unsuccessful ICMP transmissions and failed DNS queries provide evidence that external network connectivity was unavailable during testing.
@@ -76,3 +96,4 @@ These tests assess external network connectivity at the time of testing. They do
 - [Windows Server Network Isolation](54-windows-server-network-isolation.png)
 - [External ICMP Connectivity Test](55-windows-server-external-icmp.png)
 - [External DNS Resolution Test](56-windows-server-external-dns.png)
+- [Isolated Network Traffic Baseline](57-windows-server-isolated-baseline.png)
