@@ -144,7 +144,6 @@ The replacement environment differs from the original Apporto infrastructure. Co
 
 - [Windows Server Running Processes](48-windows-server-baseline-processes.png)
 - [Windows Server Listening TCP Ports](49-windows-server-baseline-tcp.png)
-- [Windows Server UDP Endpoints](50-windows-server-baseline-udp.png)
 - [Windows Server Running Services](51-windows-server-baseline-services.png)
 - [Wireshark Baseline Traffic](52-windows-server-baseline-traffic.png)
 - [Wireshark Protocol Hierarchy](53-windows-server-baseline-protocol-hierarchy.png)
