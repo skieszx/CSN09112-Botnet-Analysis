@@ -121,7 +121,7 @@ following directories.
 | [08 – Host Activity Baseline](08-Host-Activity-Baseline/) | Analysis of existing processes, network sockets, running services and resource utilisation |
 | [09 – Replacement Environment](09-Replacement-Environment/) | Standalone Windows Server deployment, analysis tool installation and Snort configuration validation |
 | [10 – Replacement Baseline](10-Replacement-Baseline/) | Windows Server process, service, network endpoint and baseline traffic analysis |
-| [11 – Replacement Isolation and Baseline](11-Replacement-Environment-Isolation/) | Verification of external network isolation, isolated loopback traffic baseline and Snort alert validation |
+| [11 – Replacement Isolation and Baseline](11-Replacement-Isolation-and-Baseline/) | Verification of external network isolation, isolated loopback traffic baseline and Snort alert validation |
 | [12 – Dynamic Analysis](12-Dynamic-Analysis/) | Independent packet capture, TCP conversation analysis, application-layer communications, process correlation and identification of potential detection indicators |
 | [13 – Static Analysis](13-Static-Analysis/) | SHA-256 hashing, executable metadata, digital signature verification, .NET assembly identification and embedded string analysis |
 | [14 – Behavioural Verification](14-Behavioural-Verification/) | Application-layer message analysis, hexadecimal representation, connection behaviour, response timing and verification of dynamic findings |
