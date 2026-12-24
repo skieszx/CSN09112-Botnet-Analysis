@@ -69,3 +69,25 @@ false negatives.
 Firewall effectiveness will be evaluated by comparing
 network communications before and after defensive
 restrictions are implemented.
+
+## 6. Deviations from the Original Methodology
+
+The original experimental methodology was established before the loss of access to the university-provided Apporto infrastructure.
+
+Following the removal of the original virtual machines, a replacement standalone Windows Server environment was established. This required changes to the planned experimental architecture and evaluation procedures.
+
+The following deviations were recorded.
+
+| Original Plan | Implemented Approach |
+|---------------|----------------------|
+| Distributed virtualised environment | Standalone Windows Server virtual machine |
+| Three independent observations per principal condition | One documented principal dynamic capture with subsequent offline analysis |
+| Network-based firewall evaluation | Host-based Windows Defender Firewall evaluation |
+| Firewall log analysis | Effective policy verification and controlled connectivity testing |
+| Independent repetition of detection experiments | Comparative offline testing using identical retained packet captures |
+
+The retained experimental captures enabled consistent comparison between detection configurations.
+
+However, the reduced number of independent dynamic observations limits conclusions regarding behavioural reproducibility, while the standalone architecture limits evaluation of inter-host firewall enforcement.
+
+These limitations are considered within the subsequent experimental evaluations.
