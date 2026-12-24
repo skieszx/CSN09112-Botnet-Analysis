@@ -1,0 +1,17 @@
+# CSN09112 - Botnet Detection Rules
+# Snort 2.9.20
+
+# Rule 1 - Connection attempt detection
+alert tcp any any -> any 5000:5010 (msg:"CSN09112 Potential Botnet Connection Attempt"; flags:S,CE; sid:1000101; rev:1;)
+
+# Rule 2 - Initial application request
+alert tcp any any -> any 5000:5010 (msg:"CSN09112 Bot Initial Request Detected"; content:"isthisit "; depth:9; sid:1000102; rev:1;)
+
+# Rule 3 - Initial controller response
+alert tcp any 5000:5010 -> any any (msg:"CSN09112 Controller Response Detected"; content:"Thanks. Here it is"; sid:1000103; rev:1;)
+
+# Rule 4 - Secondary application request
+alert tcp any any -> any 5000:5010 (msg:"CSN09112 Bot Secondary Request Detected"; content:"showit|0D 0A|"; dsize:8; sid:1000104; rev:1;)
+
+# Rule 5 - Hexadecimal response structure
+alert tcp any 5000:5010 -> any any (msg:"CSN09112 Potential Hexadecimal Controller Response"; dsize:42; pcre:"/^[a-fA-F0-9]{40}\x0D\x0A$/"; sid:1000105; rev:1;)
