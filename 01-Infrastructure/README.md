@@ -61,5 +61,5 @@ and firewall restrictions require further verification.
 - [Network topology](01-network-topology.png)
 - [pfSense configuration](02-pfsense-configuration.png)
 - [Initial Ubuntu configuration](03-ubuntu-initial-configuration.png)
-- [Ubuntu network configuration](04-ubuntu-network-configuration.png)
+- [Ubuntu network configuration](04-ubuntu-network-configuration.png.png)
 - [Windows configuration](05-windows-configuration.png)
