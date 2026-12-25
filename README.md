@@ -115,8 +115,8 @@ Sections 01–08 document the original environment. Sections 09–17 document th
 - [x] Evaluate loopback enforcement limitations
 - [x] Compare detection and prevention mechanisms
 - [x] Identify potential mitigation improvements
-- [ ] Complete literature review
-- [ ] Finalise coursework report
+- [x] Complete literature review
+- [x] Finalise coursework report
 
 ## Documentation
 
